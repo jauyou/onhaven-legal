@@ -9,9 +9,9 @@ permalink: /support/
 
 **English** · [繁體中文](/onhaven-legal/support/zh/)
 
-**Last updated:** October 11, 2026
+**Last updated:** December 22, 2026
 
-Onhaven is a private personal and family finance app for iPhone. It brings your investments, income, spending, and goals together, and evaluates them every quarter. All of this runs on your device. For a walkthrough of every feature, see the [User Guide](/onhaven-legal/guide/).
+Onhaven is a private personal and family finance app for iPhone. It brings your investments, income, spending, and goals together, and evaluates them every quarter. Your records are stored on your device. Reading brokerage and card statements, and some optional AI features, may use Apple's Private Cloud Compute. For a walkthrough of every feature, see the [User Guide](/onhaven-legal/guide/).
 
 ## Contact
 
@@ -93,7 +93,7 @@ See the [Privacy Policy](/onhaven-legal/). In short:
 - Ticker symbols, to fetch prices
 - Your crypto wallet's public address, if you add a wallet
 - Encrypted records, if you use family sync
-- Statement pages or figures sent to Apple's Private Cloud Compute, when that model is used; the app tells you each time
+- Statement text, transaction descriptions, or financial figures sent to Apple's Private Cloud Compute, when that model is used
 
 **Is the analysis financial advice?**
 

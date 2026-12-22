@@ -8,7 +8,7 @@ title: Onhaven Privacy Policy
 
 **English** · [繁體中文](/onhaven-legal/zh/)
 
-**Last updated:** November 9, 2026
+**Last updated:** December 22, 2026
 
 ## 1. Introduction
 
@@ -54,28 +54,28 @@ Signing in is optional and is only needed for family sync, which keeps the recor
 
 ## 4. Data Sent to Third Parties to Make Features Work
 
-Some features need data from the internet. In each case we send the minimum needed, and never your amounts, balances, or holdings:
+Some features need data from the internet. In each case we send the minimum needed. Apart from the Apple Private Cloud Compute processing described below, we never send your amounts, balances, or holdings:
 
 | Feature | Sent to | What is sent |
 |---|---|---|
 | Stock prices and price history | Yahoo Finance (`query1.finance.yahoo.com`), Taiwan Stock Exchange (`mis.twse.com.tw`) | Ticker symbols only |
 | Exchange rates | ExchangeRate-API (`open.er-api.com`) | Nothing about you; rates are only downloaded |
 | Crypto wallet tracking (optional) | Solana RPC (public, or one you choose such as Helius), Jupiter API | Your wallet's **public** address |
-| Statement reading, category suggestions, and AI analysis (when the cloud model is used) | Apple Private Cloud Compute | The statement pages, transaction descriptions, or financial figures being processed |
+| Statement reading, category suggestions, and AI analysis (when the cloud model is used) | Apple Private Cloud Compute | The statement text, transaction descriptions, or financial figures being processed |
 
 **Apple Intelligence.** Onhaven uses Apple Intelligence in three places:
 
-- **Reading brokerage and card statements.** This uses Apple's *Private Cloud Compute* when your device supports it, because statements are often too long for the on-device model. Otherwise it uses the on-device model.
-- **Suggesting categories for bank transactions.** When Private Cloud Compute is used, only the descriptions of uncategorized rows are sent, with account and reference numbers removed.
+- **Reading brokerage and card statements.** This uses Apple's *Private Cloud Compute* automatically whenever it is available, because statements are often too long for the on-device model. The text of the statement pages is sent, including dates and amounts. If Private Cloud Compute isn't available, the on-device model is used instead. If you don't want a statement processed this way, you can enter its records by hand.
+- **Suggesting categories for bank transactions.** When Private Cloud Compute is used, only the uncategorized rows are sent: their descriptions, with account and reference numbers removed, and whether money came in or went out. Amounts, balances, and dates are not sent. This runs only when you tap **Suggest Categories**.
 - **AI analysis on the Evaluate tab.** This runs on your device unless you turn on **Use the Larger Cloud Model** yourself.
 
-Data sent to Private Cloud Compute leaves your device. Apple processes it in a verifiable private environment and does not retain it. Each of these screens tells you whether the on-device or the cloud model will be used before anything is sent. Bank statements themselves are always read on-device, from the PDF's text layer.
+Data sent to Private Cloud Compute leaves your device. Apple processes it in a verifiable private environment and does not retain it. The brokerage import, category suggestion, and AI analysis screens tell you which model will be used before anything is sent. Bank statements themselves are always read on-device, from the PDF's text layer.
 
 These providers have their own privacy policies. We have no control over them.
 
 ### 4.1 Advertising (iPhone)
 
-Without an Onhaven Pro subscription, and after the free trial, some features require watching a short rewarded ad from **Google AdMob**: one ad for each statement you import, and one ad to unlock automatic family sync on that device for one day. Ads play only when you choose to watch one. The Mac version shows no ads.
+Without an Onhaven Pro subscription, some features require watching a short rewarded ad from **Google AdMob**: one ad to have one statement read and imported, and one ad to unlock automatic family sync on that device for one day. Ads play only when you choose to watch one. The Mac version shows no ads.
 
 - **What Google collects.** The Google Mobile Ads SDK starts when the app opens, so Google can receive device and usage data even before you watch an ad. This includes your IP address and approximate location derived from it, device information, ad interactions, performance and crash data, and, if you allow tracking, your device's Advertising Identifier (IDFA). Google uses this data to deliver and measure ads and to prevent fraud. See <https://policies.google.com/technologies/partner-sites>.
 - **What Onhaven never gives Google.** We do not pass amounts, balances, holdings, categories, institution names, or any other financial record to the ads SDK.
@@ -93,7 +93,7 @@ Onhaven Pro is an optional, auto-renewing subscription sold through the App Stor
 
 - **Camera**: used only to scan a family invite or key-recovery QR code. Images are not stored or sent anywhere.
 - **Face ID / passcode**: used to confirm it's you before showing your recovery key, leaving a family, or deleting your account. Verification is done by iOS. We never receive biometric data.
-- **Files**: statements you choose are opened only when you pick them. They are read on-device, or by the optional cloud model described in Section 4, and are not uploaded to our server.
+- **Files**: statements you choose are opened only when you pick them. Bank statements are read on-device. Brokerage and card statements are read by Apple's Private Cloud Compute or the on-device model, as described in Section 4. Statement files are not uploaded to our server.
 - **Tracking (*App Tracking Transparency*)**: requested only when you choose to watch an ad, as described in Section 4.1.
 
 ## 6. Data We Do Not Collect

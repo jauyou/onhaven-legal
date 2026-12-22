@@ -10,7 +10,7 @@ description: 'Privacy policy, support and user guide for <span translate="no">On
 
 [English](/onhaven-legal/guide/) · **繁體中文**
 
-**最後更新：** 2026 年 10 月 11 日
+**最後更新：** 2026 年 12 月 22 日
 
 <span translate="no">Onhaven</span> 把投資、收支與長期目標放在一起，每一季替你評估一次，而且全部在你的 iPhone 上運算。這份說明依序介紹 App 的每個部分。
 
@@ -56,7 +56,7 @@ description: 'Privacy policy, support and user guide for <span translate="no">On
 - **從券商報表匯入**：選擇券商結單的 PDF 或圖片。<span translate="no">Onhaven</span> 會讀出持倉與交易讓你檢查，按下**匯入**之前不會寫入任何資料。檢查畫面會拿持倉加總和結單本身的總額比對；對不上時，要等你確認看過差額才能匯入。
 - **已匯入的結單**：列出所有匯入過的結單，讀錯的話可以整份刪除。
 
-報表讀取使用 Apple Intelligence。裝置支援 Apple 的 Private Cloud Compute 時會優先用它，因為它讀長結單準確得多；否則改用裝置端模型。匯入畫面一定會告訴你這次用的是哪一個。使用裝置端模型時，每一列預設都不勾選，讓你先逐筆核對數字。
+報表讀取使用 Apple Intelligence。Apple 的 Private Cloud Compute 可用時會優先用它，因為它讀長結單準確得多；否則改用裝置端模型。匯入畫面一定會告訴你這次用的是哪一個。使用裝置端模型時，每一列預設都不勾選，讓你先逐筆核對數字。
 
 ### 更新價格
 
@@ -67,11 +67,11 @@ description: 'Privacy policy, support and user guide for <span translate="no">On
 「收支」上方的選擇器有四個區塊：
 
 - **收入**與**支出**：手動新增每季的項目，例如薪水、獎金、房租、旅遊。
-- **信用卡**：匯入信用卡帳單 PDF，逐筆記錄消費。<span translate="no">Onhaven</span> 會用帳單上印的總額核對；繳款給發卡行的款項會列出，但不算支出。
+- **信用卡**：匯入信用卡帳單 PDF，逐筆記錄消費。<span translate="no">Onhaven</span> 會用帳單上印的總額核對；繳款給發卡行的款項會列出，但不算支出。跟券商報表一樣，Private Cloud Compute 可用時會優先用它讀取，否則改用裝置端模型。
 - **銀行**：匯入銀行月結單 PDF。每一列都用它後面印的餘額驗證，金額與方向跟結單完全一致。在這裡你可以：
   - 把自己帳戶之間的轉帳標成轉帳，不計入收入或支出；兩邊對得上的互轉會自動配對。
   - 遇到比平常多的薪水時，選擇多出來的部分要不要算獎金。
-  - 點**為 N 列建議分類**，讓 Apple Intelligence 替還沒分類的列填上分類。建議會標示出來，匯入前可以逐一確認。
+  - 點**為 N 列建議分類**，讓 Apple Intelligence 替還沒分類的列填上分類。建議會標示出來，匯入前可以逐一確認。這一步可能會使用 Private Cloud Compute，按鈕下方會說明送出哪些內容；結單本身一律在裝置上讀取。
 
 銀行結單必須是從銀行下載的 PDF；掃描檔沒有文字層，無法讀取。
 

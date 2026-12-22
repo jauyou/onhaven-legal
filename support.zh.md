@@ -9,9 +9,9 @@ permalink: /support/zh/
 
 [English](/onhaven-legal/support/) · **繁體中文**
 
-**最後更新：** 2026 年 10 月 11 日
+**最後更新：** 2026 年 12 月 22 日
 
-Onhaven 是注重隱私的 iPhone 個人與家庭理財 App，把投資、收入、支出與目標放在一起，每季評估一次，而且全部在你的裝置上運算。完整功能介紹請看[使用說明](/onhaven-legal/guide/zh/)。
+Onhaven 是注重隱私的 iPhone 個人與家庭理財 App，把投資、收入、支出與目標放在一起，每季評估一次。記錄存在你的裝置上；讀取券商與信用卡結單，以及部分選用的 AI 功能，可能會使用 Apple 的 Private Cloud Compute。完整功能介紹請看[使用說明](/onhaven-legal/guide/zh/)。
 
 ## 聯絡我們
 
@@ -93,7 +93,7 @@ Onhaven 是注重隱私的 iPhone 個人與家庭理財 App，把投資、收入
 - 查詢報價用的股票代號
 - 加密貨幣錢包的公開地址（有新增錢包時）
 - 加密過的記錄（使用家庭同步時）
-- 使用 Apple Private Cloud Compute 時送去處理的結單頁面或數字（App 每次都會告訴你）
+- 使用 Apple Private Cloud Compute 時送去處理的結單文字、交易描述或財務數字
 
 **分析結果算投資建議嗎？**
 

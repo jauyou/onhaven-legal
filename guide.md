@@ -10,7 +10,7 @@ description: 'Privacy policy, support and user guide for <span translate="no">On
 
 **English** · [繁體中文](/onhaven-legal/guide/zh/)
 
-**Last updated:** October 11, 2026
+**Last updated:** December 22, 2026
 
 <span translate="no">Onhaven</span> puts your investments, cash flow, and long-term goals in one place and evaluates them every quarter. All of it runs on your iPhone. This guide walks through each part of the app.
 
@@ -56,7 +56,7 @@ The Portfolio tab shows your current position:
 - **Import from Statement**: choose a brokerage statement PDF or image. <span translate="no">Onhaven</span> reads the holdings and transactions and shows them for review. Nothing is saved until you tap **Import**. The review checks the holdings against the statement's own total. If they don't add up, import stays locked until you confirm you've checked the difference.
 - **Imported Statements**: lists every statement you've imported. If one was read wrong, you can delete the whole statement.
 
-Statement reading uses Apple Intelligence. When your device supports Apple's *Private Cloud Compute*, <span translate="no">Onhaven</span> uses it, because it reads long statements far more accurately. Otherwise it falls back to the on-device model. The import screen always tells you which one it's using. When the on-device model is used, every row starts unchecked so you can verify the numbers first.
+Statement reading uses Apple Intelligence. When Apple's *Private Cloud Compute* is available, <span translate="no">Onhaven</span> uses it, because it reads long statements far more accurately. Otherwise it falls back to the on-device model. The import screen always tells you which one it's using. When the on-device model is used, every row starts unchecked so you can verify the numbers first.
 
 ### Refreshing prices
 
@@ -67,11 +67,11 @@ Pull down on the Portfolio tab, or tap **Refresh Values**, to fetch current quot
 Cash Flow has four sections, chosen with the picker at the top:
 
 - **Income** and **Expenses**: add quarterly entries by hand, such as salary, bonuses, rent, or travel.
-- **Cards**: import a credit card statement PDF to record spending transaction by transaction. <span translate="no">Onhaven</span> checks the transactions against the totals printed on the statement. Payments to the card issuer are listed but aren't counted as spending.
+- **Cards**: import a credit card statement PDF to record spending transaction by transaction. <span translate="no">Onhaven</span> checks the transactions against the totals printed on the statement. Payments to the card issuer are listed but aren't counted as spending. Like brokerage statements, card statements are read with Private Cloud Compute when it's available, and otherwise with the on-device model.
 - **Bank**: import a monthly bank statement PDF. Every row is checked against the running balance printed after it, so amounts and directions match the statement exactly. Here you can:
   - Mark transfers between your own accounts so they aren't counted as income or spending. <span translate="no">Onhaven</span> pairs matching transfers automatically.
   - Choose whether a higher-than-usual salary payment counts as a bonus.
-  - Tap **Suggest Categories** to have Apple Intelligence fill in categories for uncategorized rows. Suggestions are marked, so you can review them before importing.
+  - Tap **Suggest Categories** to have Apple Intelligence fill in categories for uncategorized rows. Suggestions are marked, so you can review them before importing. This may use Private Cloud Compute; the note under the button tells you what is sent. The statement itself is always read on your device.
 
 Bank statements must be PDFs downloaded from your bank. Scans have no text layer and can't be read.
 
