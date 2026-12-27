@@ -8,7 +8,7 @@ title: Onhaven Privacy Policy
 
 **English** · [繁體中文](/onhaven-legal/zh/)
 
-**Last updated:** December 22, 2026
+**Last updated:** December 27, 2026
 
 ## 1. Introduction
 
@@ -29,7 +29,7 @@ Everything you record in Onhaven is stored in a local database on your iPhone:
 
 If you don't use family sync, **none of this is sent to our server.** Uninstalling the app deletes it.
 
-Secrets such as your family key, device key, and any API keys you enter (for example a Solana RPC or Jupiter key) are stored in the iOS Keychain, on this device only.
+Secrets such as your family key, device key, and any API keys you enter (for example a Solana RPC, Jupiter, or Binance key) are stored in the iOS Keychain, on this device only.
 
 ## 3. Data We Store on Our Server (Only If You Sign In)
 
@@ -61,6 +61,7 @@ Some features need data from the internet. In each case we send the minimum need
 | Stock prices and price history | Yahoo Finance (`query1.finance.yahoo.com`), Taiwan Stock Exchange (`mis.twse.com.tw`) | Ticker symbols only |
 | Exchange rates | ExchangeRate-API (`open.er-api.com`) | Nothing about you; rates are only downloaded |
 | Crypto wallet tracking (optional) | Solana RPC (public, or one you choose such as Helius), Jupiter API | Your wallet's **public** address |
+| Binance account tracking (optional, read-only) | Binance API (`api.binance.com`, `fapi.binance.com`, `dapi.binance.com`) | The read-only API key you enter, and requests signed with its secret |
 | Statement reading, category suggestions, and AI analysis (when the cloud model is used) | Apple Private Cloud Compute | The statement text, transaction descriptions, or financial figures being processed |
 
 **Apple Intelligence.** Onhaven uses Apple Intelligence in three places:

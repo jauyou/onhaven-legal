@@ -9,7 +9,7 @@ permalink: /zh/
 
 [English](/onhaven-legal/) · **繁體中文**
 
-**最後更新：** 2026 年 12 月 22 日
+**最後更新：** 2026 年 12 月 27 日
 
 ## 1. 前言
 
@@ -30,7 +30,7 @@ Onhaven 的核心原則是：**你的財務記錄留在你的裝置上。** 不�
 
 如果你不使用家庭同步，**以上資料完全不會傳到我們的伺服器**；刪除 App 就一併刪除。
 
-家庭金鑰、裝置金鑰，以及你輸入的 API 金鑰（例如 Solana RPC 或 Jupiter）都存放在 iOS 鑰匙圈，且限定只存在這台裝置上。
+家庭金鑰、裝置金鑰，以及你輸入的 API 金鑰（例如 Solana RPC、Jupiter 或幣安）都存放在 iOS 鑰匙圈，且限定只存在這台裝置上。
 
 ## 3. 我們伺服器上的資料（僅在你登入時）
 
@@ -62,6 +62,7 @@ Onhaven 的核心原則是：**你的財務記錄留在你的裝置上。** 不�
 | 股價與歷史股價 | Yahoo Finance（`query1.finance.yahoo.com`）、臺灣證券交易所（`mis.twse.com.tw`） | 只有股票代號 |
 | 匯率 | ExchangeRate-API（`open.er-api.com`） | 不送出任何你的資料，只下載匯率 |
 | 加密貨幣錢包追蹤（選用） | Solana RPC（公開節點或你指定的，例如 Helius）、Jupiter API | 錢包的**公開**地址 |
+| 幣安帳戶追蹤（選用、唯讀） | 幣安 API（`api.binance.com`、`fapi.binance.com`、`dapi.binance.com`） | 你輸入的唯讀 API 金鑰，以及用 Secret Key 簽章的請求 |
 | 結單讀取、分類建議、AI 分析（使用雲端模型時） | Apple Private Cloud Compute | 正在處理的結單文字、交易描述或財務數字 |
 
 **Apple Intelligence**：Onhaven 在三個地方使用 Apple Intelligence：
